@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 'The Long Discourses | The Noble Wheel-Turning King’s Cultivation'
+title: 'The Long Discourses | 6. The Noble Wheel-Turning King’s Cultivation'
 type: kramdown
 base: ../../
 previous: DA_5.html

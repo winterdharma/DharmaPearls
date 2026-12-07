@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 'The Long Discourses | Govinda'
+title: 'The Long Discourses | 3. Govinda'
 type: kramdown
 base: ../../
 previous: DA_2.html

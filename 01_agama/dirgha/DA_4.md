@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 'The Long Discourses | Janavṛṣabha'
+title: 'The Long Discourses | 4. Janavṛṣabha'
 type: kramdown
 base: ../../
 previous: DA_3.html

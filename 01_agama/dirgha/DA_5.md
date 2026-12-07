@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 'The Long Discourses | The Smaller Teaching on Origination'
+title: 'The Long Discourses | 5. The Smaller Teaching on Origination'
 type: kramdown
 base: ../../
 previous: DA_4.html

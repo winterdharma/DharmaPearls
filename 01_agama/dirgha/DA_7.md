@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 'The Long Discourses | Padāśva'
+title: 'The Long Discourses | 7. Padāśva'
 type: kramdown
 base: ../../
 previous: DA_6.html
